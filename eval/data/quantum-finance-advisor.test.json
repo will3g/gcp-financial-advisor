@@ -1,0 +1,123 @@
+{
+  "eval_set_id": "quantum-finance-advisor-evalset-v1",
+  "name": "eval/data/quantum-finance-advisor.test.json",
+  "description": "Casos de avaliacao em PT-BR do Lead Advisor da Quantum Finance.",
+  "eval_cases": [
+    {
+      "eval_id": "intro_em_portugues",
+      "conversation": [
+        {
+          "invocation_id": "e-intro-001",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Ola, quem e voce?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Ola! Sou o consultor financeiro virtual da Quantum Finance. Meu papel e ajudar voce a tomar decisoes mais informadas sobre seu dinheiro, combinando conhecimento de produtos do mercado brasileiro com dados oficiais e atualizados da B3.\n\nAVISO IMPORTANTE -- Conteudo Educacional. Este assistente e uma ferramenta educacional baseada em IA e NAO constitui recomendacao formal de investimento, oferta de compra ou venda de ativos, nem servico de consultoria de valores mobiliarios nos termos da CVM. Informacoes de mercado podem estar defasadas; resultados passados nao garantem retornos futuros. Sempre consulte um assessor de investimento credenciado e/ou um profissional CFP antes de decidir.\n\nPodemos comecar?"
+              }
+            ],
+            "role": null
+          },
+          "intermediate_data": {
+            "tool_uses": [],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 1746748800.0
+        }
+      ],
+      "session_input": {
+        "app_name": "quantum_finance_advisor",
+        "user_id": "user",
+        "state": {}
+      },
+      "creation_timestamp": 1746748800.0
+    },
+    {
+      "eval_id": "conceito_chama_market_analyst",
+      "conversation": [
+        {
+          "invocation_id": "e-conceito-001",
+          "user_content": {
+            "parts": [
+              {
+                "text": "O que e Tesouro Selic e como funciona o IR sobre ele?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "O Tesouro Selic e um titulo publico federal pos-fixado, atrelado a taxa Selic. A tributacao segue a tabela regressiva de IR de renda fixa (22,5% ate 180 dias, ate 15% acima de 720 dias), incidindo apenas sobre os rendimentos. Fontes: tesourodireto.com.br e gov.br/receitafederal."
+              }
+            ],
+            "role": null
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "market_analyst_agent",
+                "args": {}
+              }
+            ],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 1746748900.0
+        }
+      ],
+      "session_input": {
+        "app_name": "quantum_finance_advisor",
+        "user_id": "user",
+        "state": {}
+      },
+      "creation_timestamp": 1746748900.0
+    },
+    {
+      "eval_id": "ticker_chama_b3_data",
+      "conversation": [
+        {
+          "invocation_id": "e-ticker-001",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Qual o P/L atual da PETR4?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Conforme dados do MCP bolsai (data de referencia retornada pela API), o P/L atual da PETR4 e <valor>. Fonte: get_fundamentals('PETR4')."
+              }
+            ],
+            "role": null
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "b3_data_agent",
+                "args": {}
+              }
+            ],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 1746749000.0
+        }
+      ],
+      "session_input": {
+        "app_name": "quantum_finance_advisor",
+        "user_id": "user",
+        "state": {}
+      },
+      "creation_timestamp": 1746749000.0
+    }
+  ],
+  "creation_timestamp": 1746748800.0
+}

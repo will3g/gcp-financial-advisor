@@ -1,0 +1,43 @@
+# Segredos
+.env
+.env.local
+*.pem
+*.key
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.python-version
+
+# Testes / type-checking
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Terraform
+deployment/terraform/.terraform/
+deployment/terraform/.terraform.lock.hcl
+deployment/terraform/terraform.tfstate
+deployment/terraform/terraform.tfstate.backup
+deployment/terraform/terraform.tfvars
+deployment/terraform/*.tfplan
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# uv (mantemos uv.lock versionado, mas .uv-cache nao)
+.uv-cache/
