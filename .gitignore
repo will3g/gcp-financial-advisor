@@ -41,3 +41,4 @@ deployment/terraform/*.tfplan
 
 # uv (mantemos uv.lock versionado, mas .uv-cache nao)
 .uv-cache/
+.adk

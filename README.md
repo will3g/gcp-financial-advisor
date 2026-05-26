@@ -4,22 +4,10 @@ Sistema de IA agêntica que atua como **Consultor Financeiro** para
 clientes da empresa fictícia **Quantum Finance**, com diferencial de
 consumir **dados oficiais da B3 em tempo real** (anti-alucinação).
 
-Entrega FIAP MBA — IA Multi-Agentes (peso **8,0** na nota).
-
 > Adaptado do sample oficial
 > [Google ADK Financial Advisor](https://github.com/google/adk-samples/tree/main/python/agents/financial-advisor),
 > reduzido aos 3 agentes do enunciado, traduzido para PT-BR e
 > integrado ao MCP server **bolsai-mcp** para dados da B3.
-
----
-
-## Grupo
-
-| Nome | RM |
-|------|----|
-| Rodrigo | 363289 |
-| William | 364253 |
-| Isabelle | 363495 |
 
 ---
 
